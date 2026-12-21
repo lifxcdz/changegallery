@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Galeri by alifdiaz</string>
+    <string name="by_author">by alifdiaz</string>
+    <string name="title_gallery">Galeri</string>
+    <string name="title_pick_media">Pilih Media</string>
+    <string name="title_pick_photo">Pilih Foto</string>
+    <string name="title_pick_video">Pilih Video</string>
+    <string name="tab_all">Semua</string>
+    <string name="tab_live">Foto Live</string>
+    <string name="tab_video">Video</string>
+    <string name="cancel">Batal</string>
+    <string name="back">‹ Kembali</string>
+    <string name="done_format">Selesai (%1$d)</string>
+    <string name="badge_live">LIVE</string>
+    <string name="empty_all">Belum ada foto atau video</string>
+    <string name="empty_live">Belum ada Foto Live</string>
+    <string name="empty_video">Belum ada video</string>
+    <string name="scanning_live">Memindai Foto Live…</string>
+    <string name="permission_message">Izinkan akses ke foto dan video agar galeri bisa ditampilkan.</string>
+    <string name="permission_button">Izinkan Akses</string>
+    <string name="live_not_found">Video Foto Live tidak ditemukan</string>
+    <string name="video_error">Video tidak dapat diputar</string>
+</resources>
